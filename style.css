@@ -1,0 +1,37 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#grid {
+    display: grid;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.cell {
+    width: 60px;
+    height: 60px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.agent {
+    background-color: blue;
+    color: white;
+}
+
+.safe {
+    background-color: lightgreen;
+}
+
+.unknown {
+    background-color: lightgray;
+}
+
+.danger {
+    background-color: red;
+    color: white;
+}

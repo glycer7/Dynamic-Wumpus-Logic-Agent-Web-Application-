@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dynamic Wumpus Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dynamic Wumpus Logic Agent</h1>
+
+<div id="controls">
+    Rows: <input type="number" id="rows" value="4">
+    Cols: <input type="number" id="cols" value="4">
+    <button onclick="initWorld()">Start</button>
+    <button onclick="stepAgent()">Next Step</button>
+</div>
+
+<div id="grid"></div>
+
+<div id="metrics">
+    <h3>Metrics</h3>
+    <p>Inference Steps: <span id="steps">0</span></p>
+    <p>Percepts: <span id="percepts">None</span></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
